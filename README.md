@@ -3,7 +3,7 @@
 
 ```cplusplus
 synchronicity
-web  $   nigger.living
+web  $   mm6.lol
 ```
 &zwnj; 
 &zwnj; 
