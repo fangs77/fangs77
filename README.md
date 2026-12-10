@@ -5,6 +5,8 @@
 equal by death
 contact  $  t.me/+16814626322
 ```
-&zwnj; 
-&zwnj; 
-![](https://komarev.com/ghpvc/?username=uidalan)
+&zwnj;
+&zwnj;
+<a href="https://liveflagcounter.com/stats/5QSpb8Gf" target="_blank" rel="noopener">
+  <img align="left" src="https://liveflagcounter.com/c/5QSpb8Gf.svg" alt="Live Flag Counter" height="30" style="max-width:100%;height:auto">
+</a>
