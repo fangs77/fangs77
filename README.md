@@ -2,8 +2,8 @@
 <img align="left" src="https://i.imgur.com/Im1kTL0.png" width="147"/> 
 
 ```cplusplus
-equal by death
-contact  $  t.me/+16814626322
+humans are equal only by death
+inquiries  $  t.me/+16814626322
 ```
 &zwnj;
 &zwnj;
