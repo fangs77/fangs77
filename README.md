@@ -3,7 +3,8 @@
 
 ```cplusplus
 equal by death
-telegram  $  +16814626322
+contact  $  
+https://t.me/+16814626322
 ```
 &zwnj; 
 &zwnj; 
