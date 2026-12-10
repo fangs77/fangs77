@@ -3,8 +3,7 @@
 
 ```cplusplus
 equal by death
-contact  $  
-https://t.me/+16814626322
+contact  $  t.me/+16814626322
 ```
 &zwnj; 
 &zwnj; 
