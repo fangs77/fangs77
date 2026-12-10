@@ -3,7 +3,7 @@
 
 ```cplusplus
 equal by death
-telegram  $   +16814626322
+telegram  $  +16814626322
 ```
 &zwnj; 
 &zwnj; 
