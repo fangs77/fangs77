@@ -2,8 +2,8 @@
 <img align="left" src="https://i.imgur.com/Im1kTL0.png" width="147"/> 
 
 ```cplusplus
-synchronicity
-web  $   mm6.lol
+equal by death
+telegram  $   +16814626322
 ```
 &zwnj; 
 &zwnj; 
