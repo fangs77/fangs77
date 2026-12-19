@@ -2,7 +2,7 @@
 <img align="left" src="https://i.imgur.com/Im1kTL0.png" width="147"/> 
 
 ```cplusplus
-i enjoy making stuff and publishing it
+humanity is equal by death
 inquiries  $  t.me/+16814626322
 ```
 &zwnj;
